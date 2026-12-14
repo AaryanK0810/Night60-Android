@@ -292,7 +292,7 @@ fun Night60Screen(
                 }
 
                 // Status toast banner
-                AnimatedVisibility(
+                androidx.compose.animation.AnimatedVisibility(
                     visible = statusBanner != null,
                     enter = fadeIn(),
                     exit = fadeOut(),
